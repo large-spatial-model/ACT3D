@@ -64,6 +64,11 @@ a:hover { text-decoration: underline; }
 }
 .hero h1 .method-name { color: var(--accent); }
 
+.hero .conference {
+  display: inline-block; margin: 0.35rem 0 0.55rem;
+  background: var(--accent); color: #fff; border-radius: 999px;
+  padding: 0.18rem 0.95rem; font-size: 0.98rem; font-weight: 700; letter-spacing: 0.04em;
+}
 .hero .venue { color: var(--ink-soft); font-size: 1.05rem; margin-bottom: 1.4rem; }
 
 .authors { font-size: 1.08rem; margin-bottom: 0.35rem; }
