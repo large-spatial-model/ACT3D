@@ -4,12 +4,15 @@
 
 # Act3D: Learning to Think and Explore in 3D World
 
+![ICLR 2027](https://img.shields.io/badge/ICLR-2027-2e5fa3.svg)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.21783-b31b1b.svg)](https://arxiv.org/abs/2610.21783)
 [![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://large-spatial-model.github.io/ACT3D/)
 [![Code](https://img.shields.io/badge/GitHub-Code-181717.svg?logo=github&logoColor=white)](https://github.com/large-spatial-model/ACT3D)
 [![Data](https://img.shields.io/badge/%F0%9F%A4%97%20Data-Act3D--data-yellow.svg)](https://huggingface.co/datasets/ACT3D/Act3D-data)
 
 Yijiang Li, Bingyang Wang, Nuno Vasconcelos
+
+**ICLR 2027**
 
 </div>
 
@@ -142,10 +145,10 @@ MODEL=checkpoints/act3d_rl_hf GPUS=0,1,2,3 OUT=out/act3d bash act3d/scripts/eval
 ## Citation
 
 ```bibtex
-@article{li2026act3d,
-  title   = {Learning to Think and Explore in 3D World},
-  author  = {Li, Yijiang and Wang, Bingyang and Vasconcelos, Nuno},
-  journal = {arXiv preprint arXiv:2610.21783},
-  year    = {2026}
+@inproceedings{li2027act3d,
+  title     = {Learning to Think and Explore in 3D World},
+  author    = {Li, Yijiang and Wang, Bingyang and Vasconcelos, Nuno},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
